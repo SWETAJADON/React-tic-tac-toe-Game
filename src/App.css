@@ -1,0 +1,128 @@
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0.1rem;
+}
+
+.board-container{
+    background: linear-gradient(#1E293B);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    min-height: 40vh;
+    width: 90vh;
+
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.row-container{
+    margin-bottom: 1rem;
+    display: flex;
+    gap: 10px;
+}
+
+.square{
+    background-color: white;
+    width: 100px;
+    height: 100px;  
+    border: 2px solid #475569;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 2rem;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.square:hover{
+    transform: scale(1.05);
+}
+
+.turn-x{
+    color: #3B82F6 ;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.turn-o{
+    color: #EF4444;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.winner {
+    width: 350px;
+    padding: 30px;
+    margin: 10rem;
+    text-align: center;
+
+    background-color: #1E293B;
+    border-radius: 20px;
+
+    box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.15);
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.winner h2 {
+    font-size: 32px;
+    margin: 0;
+    color: rgb(60, 225, 60);
+}
+
+.new-game {
+    padding: 12px 25px;
+    font-size: 18px;
+    font-weight: bold;
+
+    border: none;
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    background-color: #007bff;
+    color: white;
+
+    transition: all 0.3s ease;
+}
+
+.new-game:hover {
+    transform: translateY(-3px);
+    box-shadow: 0px 5px 15px rgba(0, 123, 255, 0.4);
+}
+
+.new-game:active {
+    transform: scale(0.97);
+}
+
+.h1{
+    background-color: #334155;   /* Card background */
+    color: goldenrod;              /* Text color */
+
+    padding: 15px 40px;
+    border-radius: 15px;
+
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    text-align: center;
+    margin-bottom: 25px;
+
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+
+}
